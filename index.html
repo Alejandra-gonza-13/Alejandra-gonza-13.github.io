@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alejandra González | Portfolio</title>
+  <meta name="description" content="Portfolio of Laura Alejandra González, Computer Science Technology student in Montreal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav">
+    <!-- Your symbol. If symbol.png is missing, the text "A" shows instead. -->
+    <a class="logo" href="#top"><img src="symbol.png" alt="Home" onerror="this.replaceWith('A')"></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <p class="eyebrow">Hi, I'm</p>
+      <!-- Your logo. If logo.png is missing, your name shows as text instead. -->
+      <h1 class="brand"><img src="logo.png" alt="Alejandra" onerror="this.replaceWith('Alejandra González')"></h1>
+      <p class="fullname">Laura Alejandra González · Web Developer in training</p>
+      <p class="tagline">Computer Science Technology student at Collège LaSalle, Montreal.
+        I'm learning to build clean, simple web applications.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-main" href="#projects">See my projects</a>
+        <a class="btn btn-line" href="mailto:lauraalgonza2006@gmail.com">Email me</a>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <p>
+          I'm a Computer Science Technology (DEC) student looking for my first role as a
+          <strong>Junior Web Developer</strong>. At school I work with C#, Java, SQL and
+          object-oriented programming, and I'm now learning HTML, CSS and Git by building this website.
+        </p>
+        <p>
+          Before programming, I was a competitive swimmer for seven years and a barista in a busy café.
+          These experiences taught me discipline, attention to detail and how to work well in a team.
+          I speak Spanish, English and French.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <ul class="tags">
+            <li>C#</li><li>Java</li><li>SQL</li><li>HTML5</li><li>CSS3</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Concepts</h3>
+          <ul class="tags">
+            <li>Object-oriented programming</li><li>Relational databases</li>
+            <li>SDLC</li><li>Agile basics</li><li>REST API concepts</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Tools</h3>
+          <ul class="tags">
+            <li>Git</li><li>GitHub</li><li>PostgreSQL</li><li>VS Code</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Soft skills</h3>
+          <ul class="tags">
+            <li>Teamwork</li><li>Communication</li><li>Attention to detail</li><li>Quick learner</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <!-- To add a new project: copy one <article class="project"> block and change the text. -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+
+        <article class="project">
+          <p class="project-num">01</p>
+          <h3>Personal Portfolio Website</h3>
+          <p>This website. I built it from scratch to practise HTML and CSS, make it responsive
+            for phones and computers, and publish it with GitHub Pages.</p>
+          <ul class="tags small">
+            <li>HTML5</li><li>CSS3</li><li>Responsive design</li><li>GitHub Pages</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <p class="project-num">02</p>
+          <h3>Relational Database Design</h3>
+          <p>College coursework where I designed tables and relationships, applied normalization,
+            and wrote SQL queries with joins and subqueries to retrieve and update data.</p>
+          <ul class="tags small">
+            <li>SQL</li><li>PostgreSQL</li><li>ER modelling</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <p class="project-num">03</p>
+          <h3>Object-Oriented Programming</h3>
+          <p>College coursework in Java and C# where I practised classes, encapsulation,
+            inheritance, polymorphism and exception handling.</p>
+          <ul class="tags small">
+            <li>Java</li><li>C#</li><li>OOP</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section">
+      <h2>Experience &amp; education</h2>
+      <ol class="timeline">
+        <li>
+          <span class="when">Now</span>
+          <div>
+            <h3>Computer Science Technology (DEC)</h3>
+            <p>Collège LaSalle, Montreal</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2025</span>
+          <div>
+            <h3>Barista</h3>
+            <p>Coco Café, Centre Sablon, Montreal. Fast-paced teamwork, following procedures, customer service.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2024</span>
+          <div>
+            <h3>Event Server</h3>
+            <p>Teamwork and time management in busy events.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact">
+      <h2>Let's talk</h2>
+      <p>I'm looking for an internship or a junior web developer position. Feel free to contact me!</p>
+      <div class="hero-buttons">
+        <a class="btn btn-main" href="mailto:lauraalgonza2006@gmail.com">lauraalgonza2006@gmail.com</a>
+        
+        <a class="btn btn-line" href="https://github.com/Alejandra-gonza-13">GitHub</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Laura Alejandra González · Made with HTML &amp; CSS</p>
+  </footer>
+
+</body>
+</html>
